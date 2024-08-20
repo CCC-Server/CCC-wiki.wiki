@@ -1,1 +1,2 @@
-Welcome to the CCC-wiki wiki!
+# CCC 서버 카드군 위키
+각 제작자가 자유롭게 자신의 카드군에 대해 설명을 기재할 수 있는 위키입니다.
