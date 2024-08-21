@@ -339,7 +339,7 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
   </tr>
 </table>
 
-![셰터드 섀도우 블랙 카투](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121025.jpg)<br>
+![셰터드 섀도우 블랙 카투](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121026.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -366,7 +366,7 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
   </tr>
 </table>
 
-![셰터드 섀도우 블랙 키마](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121026.jpg)<br>
+![셰터드 섀도우 블랙 키마](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121025.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
