@@ -1,1 +1,1 @@
-[ぶおおー](https://github.com/breadbag-alt)가 만든 테마에 대한 위키입니다.
+[ぶおおー](https://github.com/breadbag-alt)가 만든 테마에 대한 문서입니다.
