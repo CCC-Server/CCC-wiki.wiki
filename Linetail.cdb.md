@@ -1,6 +1,14 @@
 제작자 [라인테일](https://github.com/Moonseller99)이 만든 유희왕 오리지널 카드 테마에 대한 문서
 
 # 발키리
+![섬멸의 천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121061.jpg)<br>
+![블레스 오브 드래곤](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121062.jpg)<br>
+![하이네스 버드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121063.jpg)<br>
+![승천사 발키리어](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121064.jpg)<br>
+![신벌의 대천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121065.jpg)<br>
+![성창의 신벌](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121066.jpg)<br>
+![용염의 신벌](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121067.jpg)<br>
+![천익의 신벌](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121068.jpg)<br>
 # 붉은 눈
 ![붉은 눈의 혁기사-페이탈 기어프리드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121069.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
