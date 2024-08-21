@@ -2,7 +2,6 @@
 
 # 발키리
 ![섬멸의 천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121061.jpg)<br>
-
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -33,7 +32,6 @@
 </table>
 
 ![블레스 오브 드래곤](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121062.jpg)<br>
-
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -65,7 +63,6 @@
 </table>
 
 ![하이네스 버드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121063.jpg)<br>
-
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -97,7 +94,6 @@
 </table>
 
 ![승천사 발키리어](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121064.jpg)<br>
-
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -129,7 +125,6 @@
 </table>
 
 ![신벌의 대천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121065.jpg)<br>
-
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -290,18 +285,148 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
 
 # 셰터드 섀도우
 
-![섬멸의 천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
-(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+![셰터드 섀도우 블랙 스완](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">셰터드 섀도우 블랙 스완</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>비행야수족</td>
+    <td>어둠</td>
+    <td>1900</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. <br>①: 이 카드가 묘지에 존재할 경우, 자신의 패 / 필드에서 "융합" 마법 카드 1장이나 "퓨전" 마법 카드 1장을 묘지로 보내고 발동할 수 있다. 이 카드를 패에 넣거나 특수 소환한다. 그 후, 덱에서 "셰터드 섀도우" 몬스터 1장을 패에 넣을 수 있다. <br>②: 이 카드가 드로우 이외의 방법으로 패에 넣어졌을 경우, 자신 묘지의 "융합" 1장을 대상으로 하고 발동할 수 있다(데미지 스텝에는 발동 불가). 이 효과는, 그 카드 발동시의 효과가 된다.
+    </td>
+  </tr>
+</table>
+
+![셰터드 섀도우 블랙 레일](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121024.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">셰터드 섀도우 블랙 레일</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>비행야수족</td>
+    <td>어둠</td>
+    <td>1800</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. <br>①: 이 카드가 묘지에 존재할 경우, 자신의 패 / 필드에서 "융합" 마법 카드 1장이나 "퓨전" 마법 카드 1장을 묘지로 보내고 발동할 수 있다. 이 카드를 패에 넣거나 특수 소환한다. 그 후, 덱에서 "셰터드 섀도우" 몬스터 1장을 패에 넣을 수 있다. <br>②: 이 카드가 드로우 이외의 방법으로 패에 넣어졌을 경우, 자신 묘지의 "융합" 1장을 대상으로 하고 발동할 수 있다(데미지 스텝에는 발동 불가). 이 효과는, 그 카드 발동시의 효과가 된다.
+    </td>
+  </tr>
+</table>
+
+![셰터드 섀도우 블랙 카투](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121025.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">셰터드 섀도우 블랙 카투</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>비행야수족</td>
+    <td>어둠</td>
+    <td>1300</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. <br>①: 이 카드가 묘지에 존재할 경우, 자신의 패 / 필드에서 "융합" 마법 카드 1장이나 "퓨전" 마법 카드 1장을 묘지로 보내고 발동할 수 있다. 이 카드를 패에 넣거나 특수 소환한다. 그 후, 덱에서 "셰터드 섀도우" 몬스터 1장을 패에 넣을 수 있다. <br>②: 이 카드가 드로우 이외의 방법으로 패에 넣어졌을 경우, 자신 묘지의 "융합" 1장을 대상으로 하고 발동할 수 있다(데미지 스텝에는 발동 불가). 이 효과는, 그 카드 발동시의 효과가 된다.
+    </td>
+  </tr>
+</table>
+
+![셰터드 섀도우 블랙 키마](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121026.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">셰터드 섀도우 블랙 키마</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>비행야수족</td>
+    <td>어둠</td>
+    <td>1200</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. <br>①: 이 카드가 묘지에 존재할 경우, 자신의 패 / 필드에서 "융합" 마법 카드 1장이나 "퓨전" 마법 카드 1장을 묘지로 보내고 발동할 수 있다. 이 카드를 패에 넣거나 특수 소환한다. 그 후, 덱에서 "셰터드 섀도우" 몬스터 1장을 패에 넣을 수 있다. <br>②: 이 카드가 드로우 이외의 방법으로 패에 넣어졌을 경우, 자신 묘지의 "융합" 1장을 대상으로 하고 발동할 수 있다(데미지 스텝에는 발동 불가). 이 효과는, 그 카드 발동시의 효과가 된다.
+    </td>
+  </tr>
+</table>
+
+![셰터드 섀도우 블랙 머피](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121034.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">셰터드 섀도우 블랙 머피</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>비행야수족</td>
+    <td>어둠</td>
+    <td>1000</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다. <br>①: 이 카드가 묘지에 존재할 경우, 자신의 패 / 필드에서 "융합" 마법 카드 1장이나 "퓨전" 마법 카드 1장을 묘지로 보내고 발동할 수 있다. 이 카드를 패에 넣거나 특수 소환한다. 그 후, 덱에서 "셰터드 섀도우" 몬스터 1장을 패에 넣을 수 있다. <br>②: 이 카드가 드로우 이외의 방법으로 패에 넣어졌을 경우, 자신 묘지의 "융합" 1장을 대상으로 하고 발동할 수 있다(데미지 스텝에는 발동 불가). 이 효과는, 그 카드 발동시의 효과가 된다.
+    </td>
+  </tr>
+</table>
+
+![셰터드 섀도우 블랙 호크](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121027.jpg)<br>
+![셰터드 섀도우 블랙 벌처](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121028.jpg)<br>
+![셰터드 섀도우 블랙 로크](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121035.jpg)<br>
+![셰터드 섀도우 포에베](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121029.jpg)<br>
+![셰터드 섀도우 스테라](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121060.jpg)<br>
+![셰터드 섀도우즈](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121033.jpg)<br>
+![셰터드 섀도우즈 스피어](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121030.jpg)<br>
+![셰터드 섀도우즈 스위프트](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121031.jpg)<br>
+![셰터드 섀도우즈 스트라이크](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121032.jpg)<br>
 # 트리아드나
