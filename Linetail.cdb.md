@@ -289,4 +289,19 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
 OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%80%20%EB%88%88) 장착 마법 카드. 똑같이 [붉은 눈 인사이트](https://namu.wiki/w/%EB%B6%89%EC%9D%80%20%EB%88%88#s-10.3)로 서치가 가능하며 위의 혁기사로도 가능하다. 그렇게 장착하면 곧바로 ②의 효과를 얻어 다른 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%80%20%EB%88%88) 몬스터를 서치하거나 장착할 수 있다. 흉격과 다르게 레벨 제한이 없기 때문에 [붉은 눈의 암흑 메탈 드래곤](https://namu.wiki/w/%EB%B6%89%EC%9D%80%20%EB%88%88%EC%9D%98%20%EC%95%94%ED%9D%91%20%EB%A9%94%ED%83%88%20%EB%93%9C%EB%9E%98%EA%B3%A4) 및 [붉은 눈의 블랙 풀메탈 드래곤](https://namu.wiki/w/%EB%A9%94%ED%83%88%ED%99%94#%EB%B6%89%EC%9D%80%20%EB%88%88%EC%9D%98%20%EB%B8%94%EB%9E%99%20%ED%92%80%EB%A9%94%ED%83%88%20%EB%93%9C%EB%9E%98%EA%B3%A4) 등 강력한 최상급 몬스터까지 바로 들고 올 수 있다.<br><br>③효과는 묘지의 자원 회수 + 재장착으로 ②효과를 한 번 더 사용할 수 있게 한다. 단, 묘지 자원이 꽤나 든다는 것은 유의. 인사이트로 덤핑을 하는 순수 붉은 축에서는 크게 부담되는 양은 아니다.<br><br> 
 
 # 셰터드 섀도우
+
+![섬멸의 천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
+(https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121023.jpg)<br>
 # 트리아드나
