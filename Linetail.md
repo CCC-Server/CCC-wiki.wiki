@@ -2,7 +2,6 @@
 
 # 발키리
 # 붉은 눈
-## 붉은 눈의 혁기사-페이탈 기어프리드<br>
 ![붉은 눈의 혁기사-페이탈 기어프리드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121069.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
@@ -33,7 +32,6 @@
   </tr>
 </table>
 
-## 붉은 눈의 흉격<br>
 ![붉은 눈의 흉격](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121071.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
@@ -52,7 +50,6 @@
   </tr>
 </table>
 
-## 흑린비갑<br>
 ![흑린비감](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121070.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
