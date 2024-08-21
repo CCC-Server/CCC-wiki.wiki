@@ -5,7 +5,7 @@
 세계를 향해 나아가는 광대는 언제나 운명의 갈림길에 서 있다.
 
 ## 아르카나 포스 V-더 하이로펀트
-[아르카나 포스 V-더 하이로펀트](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124131001.jpg)<br>
+![아르카나 포스 V-더 하이로펀트](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124131001.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
