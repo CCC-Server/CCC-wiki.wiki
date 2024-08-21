@@ -1,3 +1,3 @@
 
 ---
-### **CCC Server Wiki**
+CCC Server Wiki
