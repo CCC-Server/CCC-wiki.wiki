@@ -2,13 +2,218 @@
 
 # 발키리
 ![섬멸의 천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121061.jpg)<br>
+
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">섬멸의 대천사 발키리</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>천사족</td>
+    <td>빛</td>
+    <td>1800</td>
+    <td>1700</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br> 
+      ①: 이 카드는 패를 1장 제외하고, 패에서 특수 소환할 수 있다.<br> 
+      ②: 이 카드가 특수 소환했을 경우에 발동할 수 있다. 레벨 5 이상이고 공격력 2000 이하인 천사족 몬스터 1장을 덱에서 패에 넣는다.<br>
+      ③: 자신 / 상대 메인 페이즈에 필드 / 묘지의 이 카드를 제외하고, 1000 LP를 지불하여 발동할 수 있다. 카운터 함정 카드 1장과, 그 카드에 카드명이 쓰여진 몬스터 1장을 덱에서 고르고, 그 2장을 제외한다.
+    </td>
+  </tr>
+</table>
+
 ![블레스 오브 드래곤](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121062.jpg)<br>
+
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">블레스 오브 드래곤</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>천사족</td>
+    <td>빛</td>
+    <td>2000</td>
+    <td>1500</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②④의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>  
+      ①: 이 카드는 덱에서 카운터 함정 카드를 2종류 제외하고, 패에서 특수 소환할 수 있다.<br>
+      ②: 이 카드가 특수 소환했을 경우, 1000 LP를 지불하고 발동할 수 있다. 레벨 5 이상이고 공격력 2000 이하인 천사족 몬스터 1장을 덱에서 묘지로 보낸다.<br> 
+      ③: 이 카드가 몬스터 존에 존재하는 한, 이 카드는 드래곤족으로 취급한다.<br> 
+      ④: 자신이 LP를 지불했을 경우, 필드 / 묘지의 이 카드를 제외하고 발동할 수 있다. 제외 상태인 자신의 "섬멸의 천사 발키리" 1장을 특수 소환한다.
+    </td>
+  </tr>
+</table>
+
 ![하이네스 버드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121063.jpg)<br>
+
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">하이네스 버드</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>천사족</td>
+    <td>빛</td>
+    <td>1200</td>
+    <td>2000</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②④의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br> 
+      ①: 이 카드는 덱에서 카운터 함정 카드를 2종류 제외하고, 패에서 특수 소환할 수 있다.<br> 
+      ②: 이 카드가 특수 소환했을 경우, 1000 LP를 지불하고 발동할 수 있다. 제외 상태인 자신의 "성창의 신벌", "용염의 신벌", "천익의 심벌" 중 어느 1장을 자신 필드에 세트한다.<br>
+      ③: 이 카드가 몬스터 존에 존재하는 한, 이 카드는 비행야수족으로 취급한다.<br>
+      ④: 자신이 LP를 지불했을 경우, 필드 / 묘지의 이 카드를 제외하고 발동할 수 있다. 자신의 묘지에서 "섬멸의 천사 발키리" 1장을 특수 소환한다.
+    </td>
+  </tr>
+</table>
+
 ![승천사 발키리어](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121064.jpg)<br>
+
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">승천사 발키리어</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">랭크</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>천사족</td>
+    <td>빛</td>
+    <td>2050</td>
+    <td>2800</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      레벨 5 몬스터 × 2<br>
+      이 카드는 엑시즈 소환 및 이하의 방법으로만 엑스트라 덱에서 특수 소환할 수 있다.<br> 
+      ●자신 필드의 카운터 함정 카드 2장을 제외했을 경우에 엑스트라 덱에서 특수 소환할 수 있다.<br> 
+      이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다.<br> 
+      ①: 이 카드가 특수 소환했을 경우, 또는 천사족 이외의 몬스터가 특수 소환했을 경우, 이 카드의 엑시즈 소재를 1개 제거하거나 패를 1장 제외하고, 1000 LP를 지불하여 발동할 수 있다. 덱에서 "섬멸의 천사 발키리" 1장을 특수 소환한다.
+    </td>
+  </tr>
+</table>
+
 ![신벌의 대천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121065.jpg)<br>
+
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">신벌의 대천사 발키리</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">랭크</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>천사족</td>
+    <td>빛</td>
+    <td>2300</td>
+    <td>2200</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      레벨 5 몬스터 × 2<br>
+      이 카드명의 ③의 효과는 1턴에 1번밖에 사용할 수 없다.<br> 
+      ①: 이 카드가 몬스터 존에 존재하는 한, 몬스터의 특수 소환 성공시에, 상대는 몬스터의 효과를 발동할 수 없다.<br> 
+      ②: "섬멸의 천사 발키리"를 엑시즈 소재로 하고 있는 이 카드는, 상대가 발동한 몬스터의 효과를 받지 않으며, 공격력은 1000 올린다.<br> 
+      ③: 자신 / 상대 메인 페이즈에, 이 카드의 엑시즈 소재를 1개 제거하거나 패를 1장 제외하고, 1000 LP를 지불하여 발동할 수 있다. 덱에서 카운터 함정 카드를 3종류까지 제외한다.
+    </td>
+  </tr>
+</table>
+
 ![성창의 신벌](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121066.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">성창의 신벌</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">카운터 함정</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br> 
+①: 상대 필드의 몬스터의 효과가 발동했을 때, 또는 상대 필드의 이미 앞면 표시로 존재하고 있는 마법 / 함정 카드의 효과가 발동했을 때, 1000 LP를 지불하고 발동할 수 있다. 그 발동을 무효로 하고 파괴한다.<br> 
+②: 이 카드가 제외되었을 경우에 발동할 수 있다. 이 턴의 엔드 페이즈에, 자신의 묘지 / 제외 상태인 천사족 몬스터 및 카운터 함정 카드를 합계 3장 덱으로 되돌리고, 자신은 1500 LP를 회복한다. 이 효과로 "섬멸의 천사 발키리"를 되돌렸을 경우, 추가로 "성창의 신벌" 이외의 자신의 카운터 함정 카드 1장을 제외 상태에서 자신 필드에 세트할 수 있다.
+    </td>
+  </tr>
+</table>
+
 ![용염의 신벌](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121067.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">용염의 신벌</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">카운터 함정</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br> 
+①: 패 / 묘지의 카드의 효과를 상대가 발동했을 때, 1000 LP를 지불하고 발동할 수 있다. 그 발동을 무효로 한다.<br> 
+②: 이 카드가 제외되었을 경우에 발동할 수 있다. 이 턴의 엔드 페이즈에, 자신의 묘지 / 제외 상태인 천사족 몬스터 및 카운터 함정 카드를 합계 3장 덱으로 되돌리고, 자신은 1500 LP를 회복한다. 이 효과로 "블레스 오브 드래곤"을 되돌렸을 경우, 추가로 "용염의 신벌" 이외의 자신의 카운터 함정 카드 1장을 제외 상태에서 자신 필드에 세트할 수 있다.
+    </td>
+  </tr>
+</table>
+
 ![천익의 신벌](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121068.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">천익의 신벌</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">카운터 함정</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br> 
+①: 상대가 엑스트라 덱에서 몬스터를 특수 소환할 시기에, 1000 LP를 지불하고 발동할 수 있다. 그것을 무효로 하고, 그 몬스터를 엑스트라 덱으로 되돌린다.<br>
+②: 이 카드가 제외되었을 경우에 발동할 수 있다. 이 턴의 엔드 페이즈에, 자신의 묘지 / 제외 상태인, 천사족 몬스터 및 카운터 함정 카드를 합계 3장 덱으로 되돌리고, 자신은 1500 LP를 회복한다. 이 효과로 "하이네스 버드"를 되돌렸을 경우, 추가로 "천익의 신벌" 이외의 자신의 카운터 함정 카드 1장을 제외 상태에서 자신 필드에 세트할 수 있다.
+    </td>
+  </tr>
+</table>
+
 # 붉은 눈
 ![붉은 눈의 혁기사-페이탈 기어프리드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121069.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
