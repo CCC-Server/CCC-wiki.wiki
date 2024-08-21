@@ -4,17 +4,17 @@
 # 붉은 눈
 ## 붉은 눈의 혁기사-페이탈 기어프리드<br>
 ![붉은 눈의 혁기사-페이탈 기어프리드](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121069.jpg)<br>
-<table>
+<table style="width:100%; table-layout: fixed;">
   <tr>
-    <th>카드명</th>
+    <th style="width:20%;">카드명</th>
     <th colspan="4">붉은 눈의 혁기사-페이탈 기어프리드</th>
   </tr>
   <tr align="center">
-    <td>레벨</td>
-    <td>종족</td>
-    <td>속성</td>
-    <td>공격력</td>
-    <td>수비력</td>
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
   </tr>
   <tr align="center">
     <td>7</td>
