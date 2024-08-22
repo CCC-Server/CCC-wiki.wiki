@@ -11,7 +11,7 @@
  이를 통해 테마 카드가 많이 잡혔다면 광식물의 범람을 원하는만큼 우릴 수 있게 되어있다.<br>
  또한, 광식물의 범람 자체가 공뻥에 특화되어있는 만큼, 굉장히 높은 공격력을 낼 수 있게 되어있어, 순식간에 몇만의 데미지를 뽑아내는 것도 가능하다.
 
-## 소속 카드들
+## 소속 카드
 ![광식물의 씨앗](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311001.jpg)<br>
 ![광식물의 발생](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311002.jpg)<br>
 ![광식물의 변이](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311003.jpg)<br>
@@ -37,3 +37,24 @@
  레벨 4 의식 몬스터들은 공통적으로 자신을 포함하는 패 2장을 묘지로 보내고 덱에서 "스프리드위그" 의식 마법 카드를 패에 넣는 효과를 가지고 있으며, 이렇게 패에 넣은 의식 마법 카드는 묘지에서 "스프리드위그" 의식 몬스터를 의식 소환하는 효과를 가지고 있다.<br>
  또한, 사용이 끝난 의식 마법 카드는 묘지에서 자체적으로 덱으로 되돌아가는 효과가 존재하기 때문에, 덱에 의식 마법 카드가 전부 떨어졌더라도 의식 몬스터를 패에서 떨구지 못 할 걱정은 하지 않아도 된다.<br>
  테마 8랭크 엑시즈 몬스터들은 조건을 만족하는 식물족 랭크 4 엑시즈 몬스터 위에 겹쳐서 엑시즈 소환할 수 있으며, 이 때문에 8레벨 의식 몬스터의 의식 소환 없이도 8랭크 몬스터에 닿아 전개와 견제를 할 수 있다.
+
+## 소속 카드
+![스프리드위그 실프](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311007.jpg)<br>
+![스프리드위그 플로라](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311008.jpg)<br>
+![스프리드위그 님프](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311009.jpg)<br>
+![스프리드위그 노움](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311010.jpg)<br>
+![스프리드위그 픽시](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311011.jpg)<br>
+![스프리드위그 세라핌](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311012.jpg)<br>
+![스프리드위그 아리엘](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311013.jpg)<br>
+![스프리드위그 가드닝](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311014.jpg)<br>
+![스프리드위그 디펜스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311015.jpg)<br>
+![스프리드위그 유니온](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311016.jpg)<br>
+![스프리드위그 제피아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311017.jpg)<br>
+![스프리드위그 저머네이트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311018.jpg)<br>
+![스프리드위그 시드](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311020.jpg)<br>
+![스프리드위그 베툴라](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311021.jpg)<br>
+![스프리드위그 아단소니아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311022.jpg)<br>
+![스프리드위그 피세아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311023.jpg)
+
+### 서포트 카드
+![요정계 아발론](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311019.jpg)
