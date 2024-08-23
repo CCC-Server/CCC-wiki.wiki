@@ -100,7 +100,7 @@
 </table>
 <br>
 
-![광식물의 뱀-아지다하카](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311005.jpg)
+![광식물의 뱀-아지다하카](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311005.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
   <tr>
     <th style="width:20%;">카드명</th>
@@ -151,24 +151,467 @@
 
 ## 소속 카드
 ![스프리드위그 실프](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311007.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 실프</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>1600</td>
+    <td>400</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 포함하는 패 2장을 묘지로 보내고 발동할 수 있다. 덱에서 "스프리드위그" 의식 마법 카드 1장을 패에 넣는다.<br>
+      ②: 이 카드를 의식 소환했을 경우에 발동할 수 있다. 패 / 덱에서 "스프리드위그 실프" 이외의 레벨 4 "스프리드위그" 의식 몬스터 1장을 의식 소환 취급하여 특수 소환한다.<br>
+      ③: 이 카드가 묘지에 존재할 경우, 자신 필드의 식물족 엑시즈 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 카드를 그 몬스터의 엑시즈 소재로 한다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 플로라](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311008.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 플로라</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>800</td>
+    <td>1200</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 포함하는 패 2장을 묘지로 보내고 발동할 수 있다. 덱에서 "스프리드위그" 의식 마법 카드 1장을 패에 넣는다.<br>
+      ②: 이 카드를 의식 소환했을 경우에 발동할 수 있다. 자신의 덱 / 묘지에서 "스프리드위그" 몬스터 1장을 패에 넣는다.<br>
+      ③: 자신 / 상대의 메인 페이즈에, 패를 1장 버리고 발동할 수 있다. "스프리드위그" 엑시즈 몬스터 1장을, 자신 필드의 이 카드 위에 겹쳐서 엑시즈 소환으로 취급하고 엑스트라 덱에서 특수 소환한다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 님프](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311009.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 님프</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>1000</td>
+    <td>1000</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 포함하는 패 2장을 묘지로 보내고 발동할 수 있다. 덱에서 "스프리드위그" 의식 마법 카드 1장을 패에 넣는다.<br>
+      ②: 이 카드를 의식 소환했을 경우에 발동할 수 있다. 자신의 덱 위에서 카드를 3장 넘긴다. 그 중에서 "스프리드위그" 카드 1장을 골라 패에 넣을 수 있다. 남은 카드는 묘지로 보낸다.<br>
+      ③: 이 카드를 묘지에서 제외하고, 자신 묘지의 "스프리드위그" 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 노움](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311010.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 노움</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>50</td>
+    <td>2000</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 포함하는 패 2장을 묘지로 보내고 발동할 수 있다. 덱에서 "스프리드위그" 의식 마법 카드 1장을 패에 넣는다.<br>
+      ②: 이 카드를 의식 소환했을 경우에 발동할 수 있다. 덱에서 "스프리드위그" 카드 1장을 묘지로 보낸다.<br>
+      ③: 이 카드가 묘지에 존재할 경우, 자신 필드의 식물족 엑시즈 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터의 엑시즈 소재를 1개 제거하고, 이 카드를 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 픽시](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311011.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 픽시</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>1400</td>
+    <td>400</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 포함하는 패 2장을 묘지로 보내고 발동할 수 있다. 덱에서 "스프리드위그" 의식 마법 카드 1장을 패에 넣는다.<br>
+      ②: 이 카드를 의식 소환했을 경우에 발동할 수 있다. 자신은 2장 드로우한다. 그 후, 패를 1장 고르고 덱 맨 아래로 되돌린다.<br>
+      ③: 자신 필드의 식물족 몬스터 1장을 대상으로 하고 발동할 수 있다. 다음 상대 턴 종료시까지, 그 몬스터는 공격 대상이 되지 않으며, 직접 공격할 수 있다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 세라핌](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311012.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 세라핌</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>8</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>2400</td>
+    <td>3000</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 패에서 버리고 발동할 수 있다. 덱에서 "스프리드위그" 몬스터 1장을 패에 넣는다.<br>
+      ②: 이 카드를 특수 소환했을 경우에 발동할 수 있다. 자신의 묘지에서 "스프리드위그" 몬스터 1장을 앞면 수비 표시로 특수 소환한다.<br>
+      ③: 몬스터의 효과 / 마법 / 함정 카드가 발동했을 경우에 발동할 수 있다. 자신 필드의 "스프리드위그" 몬스터의 공격력 / 수비력을 500 올린다. 이 턴에, 자신 필드의 "스프리드위그" 몬스터는 각각 1번만 효과로는 파괴되지 않는다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 아리엘](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311013.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 아리엘</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>8</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>3000</td>
+    <td>1200</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      "스프리드위그" 의식 마법 카드에 의해 의식 소환.<br>
+      이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 패에서 버리고 발동할 수 있다. 덱에서 "스프리드위그" 몬스터 1장을 패에 넣는다.<br>
+      ②: 이 카드를 특수 소환했을 경우, 상대 필드의 앞면 표시의 카드 1장을 대상으로 하고 발동할 수 있다. 그 효과를 무효로 한다. 자신 필드에 "스프리드위그" 엑시즈 몬스터가 존재할 경우, 추가로 그 카드를 덱으로 되돌릴 수 있다.<br>
+      ③: 자신 필드의 식물족 몬스터 1장을 대상으로 하고 발동할 수 있다. 덱에서 그 몬스터와는 카드명이 다른 식물족 몬스터 1장을 묘지로 보낸다. 이 턴에, 그 몬스터는 1번의 배틀 페이즈 중에 2회 공격할 수 있다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 가드닝](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311014.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 가드닝</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">의식 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      식물족 의식 몬스터의 의식 소환에 필요.<br>
+      ①: 레벨 / 랭크의 합계가 의식 소환할 몬스터의 레벨 이상이 되도록, 자신의 패 / 필드의 몬스터를 릴리스하고, 자신의 묘지에서 식물족 의식 몬스터 1장을 의식 소환한다.<br>
+      ②: 이 카드가 묘지에 존재할 경우, 자신 묘지의 "스프리드위그" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 카드와 이 카드를 덱으로 되돌린다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 디펜스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311015.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 디펜스</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">의식 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      식물족 의식 몬스터의 의식 소환에 필요.<br>
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 랭크의 합계가 의식 소환할 몬스터와 같아지도록, 자신 필드 / 묘지의 식물족 몬스터를 엑스트라 덱으로 되돌리고, 자신의 묘지에서 "스프리드위그" 의식 몬스터 1장을 의식 소환한다.<br>
+      ②: 묘지의 이 카드를 덱 맨 아래로 되돌리고, 자신 필드의 랭크 4 "스프리드위그" 엑시즈 몬스터 1장을 대상으로 하고 발동할 수 있다. 랭크 8의 "스프리드위그" 엑시즈 몬스터 1장을, 대상의 자신 엑시즈 몬스터에 겹쳐 엑시즈 소환으로 취급하고 엑스트라 덱에서 특수 소환한다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 유니온](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311016.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 유니온</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">일반 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 묘지의 "스프리드위그" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 몬스터를 자신 필드에 특수 소환한다. 이 턴에, 자신은 "스프리드위그 유니온"의 효과로 같은 이름의 몬스터를 특수 소환할 수 없다.<br>
+      ②: 이 카드를 묘지에서 제외하고 발동할 수 있다. 같은 이름의 카드가 자신의 필드 / 묘지에 존재하지 않는 "스프리드위그" 카드 1장을 덱에서 묘지로 보낸다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 제피아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311017.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 제피아</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">속공 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 필드의 모든 식물족 몬스터의 공격력 / 수비력은 턴 종료시까지 1000 올린다.<br>
+      ②: 이 카드를 묘지에서 제외하고 발동할 수 있다. 덱에서 레벨 4인 "스프리드위그" 몬스터 1장을 묘지로 보내고, "스프리드위그" 의식 마법 카드 1장을 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 저머네이트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311018.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 저머네이트</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">일반 함정</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 필드의 식물족 몬스터 1장을 대상으로 하고 발동할 수 있다. 이 턴에, 그 몬스터는 "스프리드위그" 카드 이외의 마법 / 함정 카드의 효과를 받지 않는다.<br>
+      ②: 이 카드가 묘지에 존재하는 상태에서, 자신이 랭크 4의 식물족 몬스터를 소재로 한 엑시즈 소환에 성공했을 경우, 묘지의 이 카드를 제외하고, 상대 필드(앞면 표시)의 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드의 효과를 턴 종료시까지 무효로 한다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 시드](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311020.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 시드</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">랭크</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      레벨 4 몬스터 × 2<br>
+      이 카드명의 ②의 효과는 1턴에 2번까지 사용할 수 있다.<br>
+      ①: 자신 필드에 "스프리드위그" 의식 몬스터가 존재하는 한, 이 카드는 상대 몬스터의 효과를 받지 않는다.<br>
+      ②: 이 카드의 엑시즈 소재를 1개 제거하고 발동할 수 있다. 덱에서 "스프리드위그" 카드 1장을 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 베툴라](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311021.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 베툴라</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">랭크</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>8</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>2000</td>
+    <td>2800</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      식물족 레벨 8 몬스터 × 2<br>
+      "스프리드위그 베툴라"는 1턴에 1번, 자신 필드의 엑시즈 소재가 없는 랭크 4 식물족 엑시즈 몬스터 위에 겹쳐 엑시즈 소환할 수도 있다. 이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드의 엑시즈 소재를 1개 제거하고 발동할 수 있다. 덱 / 엑스트라 덱에서 식물족 몬스터 1장을 묘지로 보낸다. 이 효과로 "스프리드위그" 몬스터를 묘지로 보냈을 경우, 추가로 자신 묘지에서 식물족 몬스터 1장을 패에 넣을 수 있다.<br>
+      ②: 상대 턴에, 덱에서 "스프리드위그" 의식 마법 카드 1장을 묘지로 보내고 발동할 수 있다. 이 효과는, 그 의식 마법 카드의 발동시의 효과와 같아진다.
+    </td>
+  </tr>
+</table>
+<br>
+
 ![스프리드위그 아단소니아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311022.jpg)<br>
-![스프리드위그 피세아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311023.jpg)
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 아단소니아</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">랭크</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>8</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>800</td>
+    <td>3200</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      식물족 레벨 8 몬스터 × 2<br>
+      "스프리드위그 아단소니아는 1턴에 1번, 엑스트라 덱 이외에서 특수 소환된 랭크 4 식물족 엑시즈 몬스터 위에 겹쳐 엑시즈 소환할 수도 있다. 이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드의 엑시즈 소재를 1개 제거하고 발동할 수 있다. 자신의 묘지의 "스프리드위그" 카드를 3장까지 덱으로 되돌리고, 이 카드의 공격력은 상대 턴 엔드 페이즈까지 이 효과로 덱으로 되돌린 수 × 1000 올린다.<br>
+      ②: 이 카드가 묘지로 보내졌을 경우, 자신 묘지의 "스프리드위그" 몬스터 1장을 대상으로 하고 발동할 수 있다. 그 카드를 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![스프리드위그 피세아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311023.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">스프리드위그 피세아</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">랭크</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>8</td>
+    <td>식물족</td>
+    <td>바람</td>
+    <td>2400</td>
+    <td>2000</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      식물족 레벨 8 몬스터 × 2<br>
+      "스프리드위그 피세아"는 1턴에 1번, 이 턴에 효과를 발동하지 않은 랭크 4 식물족 엑시즈 몬스터 위에 겹쳐 엑시즈 소환할 수도 있다. 이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 특수 소환했을 경우, 필드의 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 주인의 패로 되돌린다.<br>
+      ②: 이 카드의 엑시즈 소재를 1개 제거하고, 자신 묘지의 식물족 엑시즈 몬스터 1장을 대상으로 하고 발동할 수 있다. 대상 몬스터를 엑스트라 덱으로 되돌린다. 그 후, 그 몬스터를 자신 필드의 이 카드에 겹쳐 엑시즈 소환으로 취급하고 엑스트라 덱에서 특수 소환할 수 있다.
+    </td>
+  </tr>
+</table>
 
 ### 서포트 카드
-![요정계 아발론](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311019.jpg)
+![요정계 아발론](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311019.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">요정계 아발론</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">필드 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 필드에 "스프리드위그" 의식 몬스터가 존재하는 한, 자신 필드의 식물족 몬스터는 상대 효과의 대상이 되지 않는다.<br>
+      ②: 자신 필드에 "스프리드위그" 엑시즈 몬스터가 존재할 경우, 자신의 묘지 / 제외 상태인 식물족 몬스터 3장을 대상으로 하고 발동할 수 있다. 그 카드를 덱으로 되돌리고, 자신은 덱에서 2장 드로우한다.<br>
+      ③: 묘지의 이 카드를 제외하고 발동할 수 있다. 덱에서 "스프리드위그" 카드 1장을 패에 넣는다.
+    </td>
+  </tr>
+</table>
 
 ## 주요 운용
  스프리드위그 의식 몬스터를 의식 소환하기 위해서는 상당히 많은 양의 카드가 필요하다.<br>
