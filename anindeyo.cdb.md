@@ -40,6 +40,7 @@
     </td>
   </tr>
 </table>
+<br>
 
 ![광식물의 발생](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311002.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
@@ -58,6 +59,7 @@
     </td>
   </tr>
 </table>
+<br>
 
 ![광식물의 변이](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311003.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
@@ -77,6 +79,7 @@
     </td>
   </tr>
 </table>
+<br>
 
 ![광식물의 진화](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311004.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
@@ -95,6 +98,7 @@
     </td>
   </tr>
 </table>
+<br>
 
 ![광식물의 뱀-아지다하카](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311005.jpg)
 <table style="width:100%; table-layout: fixed;">
