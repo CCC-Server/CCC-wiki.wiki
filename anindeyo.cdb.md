@@ -620,4 +620,5 @@
  따라서 스프리드위그 덱은 시드에 닿고, 그 효과를 통과시키는 것이 매우 중요하다.
 
  스프리드위그 시드의 소재는 굳이 의식 몬스터나 식물족 몬스터일 필요 없이 레벨 4 몬스터이기만 하면 다 되므로, [타마](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10766)[타마](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18490)나 [소환승 서몬 프리스트](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6400)와 같은 범용적인 4축 용병을 채용하는 것도 괜찮다.<br>
- 또한 스프리드위그 제피아는 전용 의식의 밑준비와 같은 역할을 수행하므로 [어리석은 부장](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=12800) 등의 활용도 고려할 수 있겠다.
+ 또한 스프리드위그 제피아는 전용 의식의 밑준비와 같은 역할을 수행하므로 [어리석은 부장](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=12800) 등의 활용도 고려할 수 있겠다.<br>
+ 마법의 묘지효과가 특히 강력한 편이고, 첫 의식 마법 발동시에는 패에 몬스터가 있을 필요가 있으므로 4렙 의식 몬스터의 효과로는 가급적이면 테마 마법을 버리도록 하자.
