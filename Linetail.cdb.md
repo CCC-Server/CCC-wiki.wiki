@@ -1,5 +1,6 @@
 제작자 [라인테일](https://github.com/Moonseller99)이 만든 유희왕 오리지널 카드 테마에 대한 문서
 
+# 메가리스
 # 발키리
 ![섬멸의 천사 발키리](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121061.jpg)<br>
 <table style="width:100%; table-layout: fixed;">
