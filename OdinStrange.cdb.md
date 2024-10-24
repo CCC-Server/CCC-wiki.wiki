@@ -37,3 +37,52 @@
 
 ## 여담
 **이 카드군은 구루미와 악몽의 1번 효과 발동 조건을 '환상마족 몬스터 이외의 몬스터가 존재하지 않을 경우'로 버프했다가 다시 롤백한 카드군이다. 공격권이 너무 넘쳐 날뛰어서....**
+
+# 검은 교단
+
+## 덱 모티브
+**던전앤파이터의 제 11사도, 혼돈의 오즈마와 그 수하 악마들과 위장자들.**
+
+## 개요
+**연속 덤핑과 묘지 자원 활용으로 횡전개, 엑시즈로 이어 상대를 제압하는 전략의 전개덱 오리카.**<br>
+**맹혈자 강화체 엑시즈들은 호감패를 처리하면서 십이수처럼 겹쳐서 엑시즈 소환할 수 있다!**<br>
+※스크립트는 ID님께서 해주셨습니다. 언젠가는 꼭 스크립트에 능통해지고 말리라.
+
+## 카드들
+![검은 교단-맹혈자-계시자 콜링 제이드](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816014.jpg)<br>
+![검은 교단-맹혈자-길 위의 벤타](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816015.jpg)<br>
+![검은 교단-맹혈자-밤의 감시자 K](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816016.jpg)<br>
+![검은 교단-맹혈자-오닉스 블랙](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816017.jpg)<br>
+![검은 교단-맹혈자-반야](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816018.jpg)<br>
+![검은 교단-맹혈자-늘어진 어둠 제트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816019.jpg)<br>
+![검은 교단-맹혈자-혼돈의 계시자 콜링 제이드](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816020.jpg)<br>
+![검은 교단-맹혈자-혼돈의 사신 벤타](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816021.jpg)<br>
+![검은 교단-맹혈자-혼돈에 잠식된 K](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816022.jpg)<br>
+![검은 교단-맹혈자-광기의 어둠 제트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816023.jpg)<br>
+![검은 교단-순혈자-데바스타르](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816024.jpg)<br>
+![검은 교단-순혈자-데스페로](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816025.jpg)<br>
+![검은 교단-순혈자-혼돈을 따르는 데스페로](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816026.jpg)<br>
+![검은 교단-순혈자-티모르](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816027.jpg)<br>
+![검은 교단-암흑기사-드러난 파멸의 베리아스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816028.jpg)<br>
+![검은 교단-암흑기사-다가온 절망의 티아매트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816029.jpg)<br>
+![검은 교단-암흑기사-검은 공포의 아스타로스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816030.jpg)<br>
+![제 11사도-혼돈의 오즈마](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816031.jpg)<br>
+![검은 교단-순혈자-반야](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816032.jpg)<br>
+![검은 교단-혼돈을 탐하는 반야](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816033.jpg)<br>
+![RUM-리벨레이션 오브 카오스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816034.jpg)<br>
+![비극의 도시 엘레리논](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816035.jpg)<br>
+![계시의 탑 엘리노스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816036.jpg)<br>
+![혼돈의 복수](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+
+## 주요 전략
+**랭크 3, 5, 7의 엑시즈를 특수 소환하는 것에 특화된 테마.**<br>
+**연속으로 덤핑, 묘지에서 위장자들을 특수 소환하면서 군단을 늘려나간다.**<br>
+**늘린 개체수로 엑시즈 소환해나가자!**<br>
+**참고로 위에서도 말했듯이 위장자의 진화체들은 패를 버리고 그 전 단계의 위장자에 겹쳐서 엑시즈 소환할 수도 있다.**<br>
+**그 과정에서 호감패를 처리하거나 연계할 수 있다.**<br>
+**묘지 자원을 적극적으로 활용하라.**<br>
+**아스타로스는 명결파, 일적을 케어할 수 있다.**<br>
+**티아매트는 미도라시와 비슷한 효과로, 상대의 특소를 제한함으로서 상대를 제압한다!**
+그리고 필드가 뚫리면, 내성을 가진 오즈마를 소환하여 역전을 노려보자!
+
+## 여담
