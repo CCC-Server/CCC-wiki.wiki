@@ -6,3 +6,4 @@
 
 ## 카드 리스트
 ![그그](https://ibb.co/5WjyBpb)
+![<a href="https://ibb.co/5WjyBpb"><img src="https://i.ibb.co/PZWnwXq/Kakao-Talk-20241026-232542937.jpg" alt="Kakao-Talk-20241026-232542937" border="0"></a>](그레이트 그레이돌 슬라임)
