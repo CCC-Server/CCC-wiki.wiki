@@ -12,3 +12,10 @@
 <a href="https://ibb.co/Tq7qc0w"><img src="https://i.ibb.co/fGyGMNX/Kakao-Talk-20241026-232542937-02.jpg" alt="Kakao-Talk-20241026-232542937-02" border="0"></a>
 
 <a href="https://ibb.co/cx46K2g"><img src="https://i.ibb.co/0QHCpYD/Kakao-Talk-20241026-232542937-03.jpg" alt="Kakao-Talk-20241026-232542937-03" border="0"></a>
+
+
+# 그럿지
+## 개요
+여러분들은 그럿지라는 카드를 아십니까? 제 경우를 말하자면, 너무 좋아서 카드군으로도 만들어보았습니다.
+
+## 카드 리스트
