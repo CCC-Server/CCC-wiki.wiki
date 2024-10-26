@@ -1,0 +1,1 @@
+제작자 [타릭광인](https://github.com/taricrazy)의 카드 데이터를 모아둔 문서입니다.
