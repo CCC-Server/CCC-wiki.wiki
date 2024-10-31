@@ -1,8 +1,8 @@
 제작자 [아닌데요](https://github.com/Anim1048576)가 만든 카드군을 정리한 문서.<br>
-스크립트는 ID님께서 작업해주셨다.
 
 # 광식물의 범람/서포트 카드
 ## 개요
+ 스크립트는 ID님께서 작업해주셨다.<br>
  유희왕의 속공 마법 카드 [광식물의 범람](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=8495)을 서포트하는 오리카들.<br>
  이름에 전부 "광식물"이 포함되나, 카드군으로서는 지정되지 않는다.
 
@@ -142,6 +142,7 @@
 
 # 스프리드위그
 ## 개요
+ 스크립트는 ID님께서 작업해주셨다.<br>
  랭크를 레벨 대신으로 하여 의식 소환을 실행하는 식물족 오리카들.
 
 ## 특징
@@ -622,3 +623,283 @@
  스프리드위그 시드의 소재는 굳이 의식 몬스터나 식물족 몬스터일 필요 없이 레벨 4 몬스터이기만 하면 다 되므로, [타마](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=10766)[타마](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=18490)나 [소환승 서몬 프리스트](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=6400)와 같은 범용적인 4축 용병을 채용하는 것도 괜찮다.<br>
  또한 스프리드위그 제피아는 전용 의식의 밑준비와 같은 역할을 수행하므로 [어리석은 부장](https://www.db.yugioh-card.com/yugiohdb/card_search.action?ope=2&cid=12800) 등의 활용도 고려할 수 있겠다.<br>
  마법의 묘지효과가 특히 강력한 편이고, 첫 의식 마법 발동시에는 패에 몬스터가 있을 필요가 있으므로 4렙 의식 몬스터의 효과로는 가급적이면 테마 마법을 버리도록 하자.
+
+# 킨더가든
+## 개요
+ 스크립트는 크로우엘님께서 작업해주셨다.<br>
+ 마법 / 함정 존에서 특수 소환되어 직접 공격으로 상대에게 데미지를 누적하는 오리카들.
+
+## 특징
+ "천년" 테마처럼, 테마 몬스터들은 마법 & 함정 존에서 특수 소환되는 효과가 있으며, 추가로 햇님반 카드는 자신을 마법 & 함정 존에 놓는 효과, 달님반 카드는 자신을 묘지에서 제외하고 다른 킨더가든 카드를 서포트하는 효과를 가지고 있다.<br>
+ 또한, 테마 몬스터들은 필드 마법의 효과로 직접 공격할 수 있어, 상대가 고타점 몬스터들로 버티더라도 안정적으로 데미지를 누적시킬 수 있다.
+
+## 소속 카드
+![킨더가든 햇님반의 릴리안](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311024.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 햇님반의 릴리안</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>빛</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 상대 몬스터의 직접 공격 선언 시에 발동할 수 있다. 패 / 필드의 이 카드를 지속 마법 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓고, 그 공격을 무효로 한다.<br>
+      ②: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 그 후, 덱에서 "킨더가든" 몬스터 1장을 묘지로 보낼 수 있다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든 햇님반의 베고니아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311025.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 햇님반의 베고니아</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>빛</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 / 상대 메인 페이즈에, 자신 필드의 마법 / 함정 카드 1장을 대상으로 하고 발동할 수 있다. 패 / 필드의 이 카드를 지속 마법 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓는다. 그 후, 그 카드를 파괴한다.<br>
+      ②: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 그 후, 자신 묘지의 레벨 1 / 식물족 몬스터 1장을 특수 소환할 수 있다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든 햇님반의 프리지아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311026.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 햇님반의 프리지아</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>빛</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 필드 존에 "어린이들의 낙원-킨더가든"이 앞면 표시로 존재할 경우에 발동할 수 있다. 패 / 필드의 이 카드를 지속 마법 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓는다.<br>
+      ②: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 그 후, 패 / 덱에서 "킨더가든" 몬스터 1장을 지속 마법 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓을 수 있다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든 달님반의 세이지](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311027.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 달님반의 세이지</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>어둠</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 그 후, 자신은 500LP 회복할 수 있다.<br>
+      ②: 이 카드를 묘지에서 제외하고 발동할 수 있다. "킨더가든 달님반의 세이지" 이외의 자신의 묘지 / 제외 상태인 "킨더가든" 몬스터 1장을 지속 마법 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓는다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든 달님반의 이리스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311028.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 달님반의 이리스</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>어둠</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 그 후, 자신은 1장 드로우할 수 있다.<br>
+      ②: 이 카드를 묘지에서 제외하고 발동할 수 있다. 덱에서 "킨더가든" 카드 1장을 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든 달님반의 페튜니아](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311029.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 달님반의 페튜니아</th>
+  </tr>
+  <tr align="center">
+    <td style="width:20%;">레벨</td>
+    <td style="width:20%;">종족</td>
+    <td style="width:20%;">속성</td>
+    <td style="width:20%;">공격력</td>
+    <td style="width:20%;">수비력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>어둠</td>
+    <td>100</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ①②의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 그 후, 필드의 마법 / 함정 카드 1장을 파괴할 수 있다.<br>
+      ②: 자신 / 상대 턴에, 이 카드를 묘지에서 제외하고, 자신 필드의 "킨더가든" 카드 1장을 대상으로 하고 발동할 수 있다. 이 턴에, 그 카드는 상대가 발동한 효과를 받지 않는다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든 네버엔딩](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311030.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든 네버엔딩</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">지속 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②③의 효과는 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드는 효과로는 파괴되지 않는다.<br>
+      ②: 패를 1장 버리고 발동할 수 있다. 자신의 덱 / 제외 상태인 "킨더가든" 몬스터 1장을 자신의 마법 & 함정 존에 지속 마법 취급으로 앞면 표시로 놓는다.<br>
+      ③: 자신 필드의 "킨더가든" 몬스터 카드가 상대에 의해 필드에서 벗어났을 경우에 발동할 수 있다. 덱에서 "킨더가든" 몬스터 1장을 패에 넣는다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![어린이들의 낙원-킨더가든](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311031.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">어린이들의 낙원-킨더가든</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">필드 마법</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      ①: 이 카드가 필드 존에 존재하는 한, 상대는 자신 필드의 "킨더가든" 몬스터를 공격 대상으로 선택할 수 없다.<br>
+      ②: 자신 필드의 몬스터가 "킨더가든" 몬스터 뿐일 경우, 자신 몬스터는 직접 공격할 수 있다.<br>
+      ③: 자신의 "킨더가든" 몬스터가 상대에게 전투 데미지를 줄 경우, 그 수치는 1000이 된다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든과 기적의 동아줄](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311032.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:20%;">카드명</th>
+    <th colspan="4">킨더가든과 기적의 동아줄</th>
+  </tr>
+  <tr align="center">
+    <td colspan="5">일반 함정</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      이 카드명의 ②의 효과는 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 자신 필드의 "킨더가든" 몬스터 카드 2장을 대상으로 하고 발동할 수 있다. 그 카드를 패로 되돌린다. 그 후, 이하의 효과중 1개를 선택해서 적용한다.<br>
+      ●상대 필드의 몬스터를 전부 파괴한다<br>
+      ●상대 필드의 마법 / 함정 카드를 전부 파괴한다.<br>
+      ②: 이 카드가 파괴되었을 경우에 발동할 수 있다. 다음 자신 배틀 페이즈를 2회 실행할 수 있다.
+    </td>
+  </tr>
+</table>
+<br>
+
+![킨더가든의 별의 요정](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124311033.jpg)<br>
+<table style="width:100%; table-layout: fixed;">
+  <tr>
+    <th style="width:25%;">카드명</th>
+    <th colspan="4">킨더가든의 별의 요정</th>
+  </tr>
+  <tr align="center">
+    <td style="width:25%;">링크</td>
+    <td style="width:25%;">종족</td>
+    <td style="width:25%;">속성</td>
+    <td style="width:25%;">공격력</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>식물족</td>
+    <td>빛</td>
+    <td>100</td>
+  </tr>
+  <tr>
+    <td colspan="5">
+      레벨 1인 식물족 몬스터 1장<br>
+      이 카드명의 ①③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+      ①: 이 카드를 특수 소환했을 경우에 발동할 수 있다. 덱에서 "어린이들의 낙원-킨더가든" 1장을 발동한다.<br>
+      ②: 이 카드는 자신 필드의 "킨더가든" 몬스터의 수까지 1번의 배틀 페이즈중에 공격할 수 있다.<br>
+      ③: 이 카드를 지속 마법 카드로 취급할 경우에 발동할 수 있다. 이 카드를 특수 소환한다. 이 턴에, 자신 필드의 "킨더가든" 몬스터 카드는 상대 효과의 대상이 되지 않는다.
+    </td>
+  </tr>
+</table>
+<br>
