@@ -13,6 +13,12 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121077.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121078.jpg" width="18%" />
 </div>
+<details>
+    <summary>마도서기 쥬논</summary>
+
+<!-- summary 아래 한칸 공백 두고 내용 삽입 -->
+
+</details>
 
 # 메가리스
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
