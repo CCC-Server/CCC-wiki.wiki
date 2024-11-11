@@ -121,6 +121,11 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121032.jpg" width="18%" />
 </div>
 
+# 십이수
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121079.jpg" width="18%" />
+</div>
+
 # 플뢰르
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121075.jpg" width="18%" />
