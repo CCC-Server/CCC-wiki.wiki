@@ -306,6 +306,17 @@
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121079.jpg" width="18%" />
 </div>
+<details>
+    <summary>십이수의 일학</summary>
+
+림크 1 / ↓ / 800 / 땅 / 야수전사족 / 링크 / 효과<br>
+링크 몬스터 이외의 "십이수" 몬스터 1장<br>
+이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다. <br>
+①: 자신 / 상대 메인 페이즈 및 배틀 페이즈에 묘지의 이 카드를 엑스트라 덱으로 되돌리고, 이하의 효과에서 1개를 선택하여 발동할 수 있다. <br>
+●덱에서 "십이수" 카드 1장을 자신 필드의 "십이수" 엑시즈 몬스터 1장의 엑시즈 소재로 한다. <br>
+●자신의 엑스트라 덱 / 묘지에서 "십이수" 엑시즈 몬스터 1장을 특수 소환하고, 자신의 패 / 필드의 다른 "십이수" 카드 1장을 그 몬스터의 엑시즈 소재로 한다.
+
+</details>
 
 # 트리아드나
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
@@ -328,6 +339,22 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121075.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121076.jpg" width="18%" />
 </div>
+<details>
+    <summary>꽃기사단의 만마</summary>
+
+레벨 2 / 200 / 400 / 바람 / 야수족 / 튜너 / 효과<br>
+이 카드는 "싱크론" 튜너 대신 싱크로 소재로 할 수 있다. 이 카드명의 ①의 효과는 1턴에 1번밖에 사용할 수 없다. <br>
+①: 이 카드를 패에서 버리고 발동할 수 있다. 빛 속성 "성기사" 몬스터나 레벨 6 이하의 야수족 / 바람 속성 몬스터 1장을 덱에서 특수 소환한다. 그 후, 상대 필드에 카드가 존재할 경우, 덱에서 "플뢰르 드 플뢰레" 1장을 세트할 수 있다. <br>
+②: 이 카드가 바람 속성 싱크로 몬스터의 싱크로 소재로서 묘지로 보내졌을 경우에 발동할 수 있다. 자신의 묘지에서 융합 몬스터 1장을 특수 소환하고, 자신 필드의 모든 싱크로 몬스터의 공격력을 배로 한다.<br><br>
+
+플뢰르 드 미나<br>
+레벨 6 / 2400 / 1800 / 빛 / 야수전사족 / 융합 / 효과<br>
+전사족 / 빛 속성 몬스터 + 야수족 몬스터<br>
+자신의 필드 / 묘지 / 제외 상태의 상기 카드를 덱으로 되돌렸을 경우에만 엑스트라 덱에서 특수 소환할 수 있다.<br>
+①: 이 카드를 엑스트라 덱에서 특수 소환했을 경우에 발동한다. 이 턴에, 자신은 싱크로 몬스터밖에 엑스트라 덱에서 특수 소환할 수 없다. 그 후, 상대 묘지에 카드가 존재할 경우, 자신의 패 / 묘지에서 레벨 2 이하의 몬스터 1장을 특수 소환할 수 있다.<br>
+②: 1턴에 1번, 상대 필드의 앞면 표시 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드의 효과를 무효로 한다.
+
+</details>
 
 전투 데미지를 통한 원턴킬을 지향하는 후공 테마
 
@@ -355,3 +382,12 @@
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121059.jpg" width="18%" />
 </div>
+<details>
+    <summary>골디네이드 Call-In</summary>
+
+속공마법<br>
+①: 1000 LP를 지불하고, 이하의 효과 중에서 1개를 선택하여 발동할 수 있다.<br>
+●상대 필드의 마법 / 함정 카드 1장을 파괴한다.<br>
+●자신은 1장 드로우한다.
+
+</details>
