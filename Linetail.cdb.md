@@ -74,7 +74,7 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121032.jpg" width="18%" />
 </div>
 
-정통 "융합"을 사용하는 융합 소환 테마. 
+정통 "융합"을 사용하는 융합 소환 테마
 
 # 십이수
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
