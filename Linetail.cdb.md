@@ -111,16 +111,12 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121027.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121028.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121035.jpg" width="20%" />
-</div>
-<div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121029.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121060.jpg" width="20%" />
 </div>
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121033.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121030.jpg" width="20%" />
-</div>
-<div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121031.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121032.jpg" width="20%" />
 </div>
@@ -136,8 +132,6 @@ OCG에는 존재하지 않는 [붉은 눈](https://namu.wiki/w/%EB%B6%89%EC%9D%8
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121036.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121037.jpg" width="20%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121038.jpg" width="20%" />
-</div>
-<div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121039.jpg" width="20%" />
 </div>
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
