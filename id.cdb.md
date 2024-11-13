@@ -46,3 +46,43 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161085.jpg" width="30%" />
 </div>
 상대 필드의 앞면 표시 카드와 뒷면 표시 카드의 매수의 차를 세어 상대의 플레이에 제약을 주는 테마
+
+# 독훼귀
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161096.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161100.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161099.jpg" width="30%" />
+</div>
+엑시즈 소재를 쌓아 그에 비례한 데미지를 누적하여 상대의 LP를 전부 깎아내는 테마
+
+# 캘라피스
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161110.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161117.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161116.jpg" width="30%" />
+</div>
+제외 상태에서 마법 / 함정 카드를 세트하여 그 효과를 강화하고 제외를 트리거로 소생하여 전개하는 테마
+
+# 나우프라테
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161126.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161132.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161131.jpg" width="30%" />
+</div>
+몬스터 취급의 지속 함정 카드를 이용하여 링크 전개를 하고 또 그것으로 상대를 방해하는 테마
+
+# 제르디알
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161141.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161146.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161145.jpg" width="30%" />
+</div>
+패에 다섯 종류의 몬스터를 모아 여러 효과를 강화하고 특수 승리까지 노릴 수 있는 테마
+
+# 휴프알테
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161154.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161161.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161160.jpg" width="30%" />
+</div>
+자신의 엑시즈 몬스터를 뒷면 수비 표시로 하여 표시 형식 변경 등의 강한 견제를 구성하는 테마
