@@ -13,7 +13,7 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161026.jpg" width="30%" /> 
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161025.jpg" width="30%" />
 </div>
-필드의 존을 사용하지 못하게 하면서 자신의 전개에 박차를 가하고 상대의 움직임을 억제하는 테마
+필드의 존을 사용하지 못하게 하면서 자신의 전개는 박차를 가하고 상대의 전개는 억제하는 테마
 
 # 엄브라레
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
@@ -37,4 +37,12 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161072.jpg" width="30%" /> 
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161071.jpg" width="30%" />
 </div>
-카드를 파괴하는 마법 카드를 활용하여 필드를 밀어버리고 효과로 묘지로 보내는 것을 트리거로 삼는  테마
+카드를 파괴하는 마법 카드를 활용하여 필드를 밀어버리고 효과로 묘지로 보내는 것을 트리거로 삼는 테마
+
+# 아스타테리아
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161079.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161086.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161085.jpg" width="30%" />
+</div>
+상대 필드의 앞면 표시 카드와 뒷면 표시 카드의 매수의 차를 세어 상대의 플레이에 제약을 주는 테마
