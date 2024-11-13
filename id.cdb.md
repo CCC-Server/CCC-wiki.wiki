@@ -29,4 +29,4 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161055.jpg" width="30%" /> 
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161054.jpg" width="30%" />
 </div>
-장착 마법을 무한히 장착하여 그 장착 횟수에 따라 추가적인 이득과 견제력을 갖는 테마
+한 장착 마법을 여러 번 장착하여 그 장착 횟수에 따라 추가적인 이득과 견제력을 갖는 테마
