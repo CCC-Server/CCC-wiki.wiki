@@ -30,3 +30,11 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161054.jpg" width="30%" />
 </div>
 한 장착 마법을 여러 번 장착하여 그 장착 횟수에 따라 추가적인 이득과 견제력을 갖는 테마
+
+# 사이클래시
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161063.jpg" width="30%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161072.jpg" width="30%" /> 
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124161071.jpg" width="30%" />
+</div>
+카드를 파괴하는 마법 카드를 활용하여 필드를 밀어버리고 효과로 묘지로 보내는 것을 트리거로 삼는  테마
