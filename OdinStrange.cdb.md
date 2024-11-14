@@ -13,19 +13,19 @@
 ## 카드들
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
-![메타모르비다-시로코의 악몽](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816006.jpg)<br>
-![메타모르비다-먹어치우는 거스티](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816007.jpg)<br>
-![제 5사도-무형의 시로코](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816008.jpg)<br>
-![제 5사도-무언의 시로코-길리](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816009.jpg)<br>
-![제 5사도-무아의 시로코-레베체](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816010.jpg)<br>
-![제 5사도-무념의 시로코-레스테](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816011.jpg)<br>
-![메타모르비다-매혹의 하니에르](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816012.jpg)<br>
-![메타모르비다-꿈 속의 올드 해그](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816013.jpg)<br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810002.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810003.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810004.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810005.jpg" width="18%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810006.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810007.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810008.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810009.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810010.jpg" width="18%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810011.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810012.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810013.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810014.jpg" width="18%" />
 
 ## 주요 전략
 **랭크 6의 엑시즈를 특수 소환하는 것에 특화된 테마.**<br>
