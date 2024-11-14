@@ -11,6 +11,7 @@
 ※스크립트는 ID님께서 해주셨습니다.
 
 ## 카드들
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
 ![메타모르비다-터뜨리는 트라](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816001.jpg)<br>
 ![메타모르비다-흡수하는 타나](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816002.jpg)<br>
 ![메타모르비다-자비의 비타](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816003.jpg)<br>
