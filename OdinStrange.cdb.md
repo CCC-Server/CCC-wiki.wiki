@@ -53,12 +53,28 @@
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810014.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810015.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
-
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810016.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810017.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810018.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810019.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810020.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810021.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810022.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810023.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810024.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810025.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810026.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810027.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810028.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810029.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810030.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810031.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810032.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810033.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810034.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810035.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810036.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810037.jpg" width="33%" /><br>
 
 ## 주요 전략
 **랭크 3의 엑시즈를 특수 소환하는 것에 특화된 테마.**<br>
