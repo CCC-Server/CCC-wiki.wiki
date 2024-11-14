@@ -12,20 +12,20 @@
 
 ## 카드들
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810002.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810003.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810004.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810005.jpg" width="20%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810006.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810007.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810008.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810009.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810010.jpg" width="20%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810011.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810012.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810013.jpg" width="20%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810014.jpg" width="20%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810002.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810003.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810004.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810005.jpg" width="19%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810006.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810007.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810008.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810009.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810010.jpg" width="19%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810011.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810012.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810013.jpg" width="19%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810014.jpg" width="19%" />
 
 ## 주요 전략
 **랭크 6의 엑시즈를 특수 소환하는 것에 특화된 테마.**<br>
