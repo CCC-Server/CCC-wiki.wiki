@@ -97,7 +97,7 @@
 **서로를 횡전개, 링크와 싱크로로 잇고 펜듈럼 소환하고 전개를 이어간다!**
 
 ## 카드들
-![셀레스티얼 타이탄-탐사자 오네그](https://github.com/CCC-Server/PG-Pics/blob/main/pics/124816038.jpg)<br>
+![셀레스티얼 타이탄-탐사자 오네그](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810038.jpg)<br>
 ![셀레스티얼 타이탄-분석가 제미아](https://github.com/CCC-Server/PG-Pics/blob/main/pics/124816039.jpg)<br>
 ![셀레스티얼 타이탄-조작하는 자 가미엘](https://github.com/CCC-Server/PG-Pics/blob/main/pics/124816040.jpg)<br>
 ![셀레스티얼 타이탄-계산하는 자 네자르](https://github.com/CCC-Server/PG-Pics/blob/main/pics/124816041.jpg)<br>
