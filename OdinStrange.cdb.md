@@ -108,8 +108,8 @@
 ![셀레스티얼 타이탄-조사자 테프럴](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810046.jpg)<br>
 ![셀레스티얼 타이탄-승인하는 자 스캐탄](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810047.jpg)<br>
 ![셀레스티얼 타이탄-말살자 엑시타르](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810048.jpg)<br>
-![셀레스티얼 타이탄-꿈꾸는 자 티아무트](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810049.jpg)<br>
-![셀레스티얼 타이탄-심판하는 자 아리솀](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810050.jpg)<br>
+![셀레스티얼 타이탄-꿈꾸는 자 티아무트](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810049.jpg)<br>
+![셀레스티얼 타이탄-심판하는 자 아리솀](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810050.jpg)<br>
 ![셀레스티얼 타이탄-원 어보브 올](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810053.jpg)<br>
 ![올마이티 셀레스티얼 타이탄-창조하는 자 이터니티](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810052.jpg)<br>
 ![셀레스티얼 타이탄-현자 에아](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810053.jpg)<br>
