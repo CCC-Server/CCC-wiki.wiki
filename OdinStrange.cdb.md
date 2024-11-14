@@ -50,30 +50,15 @@
 ※스크립트는 ID님께서 해주셨습니다. 언젠가는 꼭 스크립트에 능통해지고 말리라.
 
 ## 카드들
-![검은 교단-맹혈자-계시자 콜링 제이드](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816014.jpg)<br>
-![검은 교단-맹혈자-길 위의 벤타](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816015.jpg)<br>
-![검은 교단-맹혈자-밤의 감시자 K](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816016.jpg)<br>
-![검은 교단-맹혈자-오닉스 블랙](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816017.jpg)<br>
-![검은 교단-맹혈자-반야](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816018.jpg)<br>
-![검은 교단-맹혈자-늘어진 어둠 제트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816019.jpg)<br>
-![검은 교단-맹혈자-혼돈의 계시자 콜링 제이드](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816020.jpg)<br>
-![검은 교단-맹혈자-혼돈의 사신 벤타](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816021.jpg)<br>
-![검은 교단-맹혈자-혼돈에 잠식된 K](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816022.jpg)<br>
-![검은 교단-맹혈자-광기의 어둠 제트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816023.jpg)<br>
-![검은 교단-순혈자-데바스타르](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816024.jpg)<br>
-![검은 교단-순혈자-데스페로](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816025.jpg)<br>
-![검은 교단-순혈자-혼돈을 따르는 데스페로](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816026.jpg)<br>
-![검은 교단-순혈자-티모르](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816027.jpg)<br>
-![검은 교단-암흑기사-드러난 파멸의 베리아스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816028.jpg)<br>
-![검은 교단-암흑기사-다가온 절망의 티아매트](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816029.jpg)<br>
-![검은 교단-암흑기사-검은 공포의 아스타로스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816030.jpg)<br>
-![제 11사도-혼돈의 오즈마](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816031.jpg)<br>
-![검은 교단-순혈자-반야](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816032.jpg)<br>
-![검은 교단-혼돈을 탐하는 반야](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816033.jpg)<br>
-![RUM-리벨레이션 오브 카오스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816034.jpg)<br>
-![비극의 도시 엘레리논](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816035.jpg)<br>
-![계시의 탑 엘리노스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816036.jpg)<br>
-![혼돈의 복수](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810014.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810015.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="33%" />
+
 
 ## 주요 전략
 **랭크 3의 엑시즈를 특수 소환하는 것에 특화된 테마.**<br>
