@@ -103,6 +103,19 @@
 (https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
 (https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
 (https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
+(https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816037.jpg)<br>
 
 ## 주요 전략
 **횡전개하고 3장을 셀레스티얼로드 나이트 파샤스로 링크, 그 후 펜듈럼 소환하고 플루토를 거쳐 10레벨 천사족 싱크로 몬스터를 싱크로 소환, 플루토의 묘지 효과로 천공의 성역을 서치, 발동하여 파샤스로 천사족 1장을 서치하여 일반소환하거나 신벌을 서치한다.(에손을 펜효과로 특수소환하면 일반소환권이 남으니 걱정말자.)**
