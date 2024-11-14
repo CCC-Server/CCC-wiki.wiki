@@ -101,12 +101,12 @@
 ![셀레스티얼 타이탄-분석가 제미아](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810039.jpg)<br>
 ![셀레스티얼 타이탄-조작하는 자 가미엘](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810040.jpg)<br>
 ![셀레스티얼 타이탄-계산하는 자 네자르](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810041.jpg)<br>
-![셀레스티얼 타이탄-측정하는 자 하르겐](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810042.jpg)<br>
-![셀레스티얼 타이탄-수집하는 자 가메논](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810043.jpg)<br>
-![셀레스티얼 타이탄-검색하는 자 에손](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810044.jpg)<br>
-![셀레스티얼 타이탄-시험하는 자 지란](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810045.jpg)<br>
-![셀레스티얼 타이탄-조사자 테프럴](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810046.jpg)<br>
-![셀레스티얼 타이탄-승인하는 자 스캐탄](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810047.jpg)<br>
+![셀레스티얼 타이탄-측정하는 자 하르겐](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810042.jpg)<br>
+![셀레스티얼 타이탄-수집하는 자 가메논](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810043.jpg)<br>
+![셀레스티얼 타이탄-검색하는 자 에손](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810044.jpg)<br>
+![셀레스티얼 타이탄-시험하는 자 지란](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810045.jpg)<br>
+![셀레스티얼 타이탄-조사자 테프럴](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810046.jpg)<br>
+![셀레스티얼 타이탄-승인하는 자 스캐탄](https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810047.jpg)<br>
 ![셀레스티얼 타이탄-말살자 엑시타르](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810048.jpg)<br>
 ![셀레스티얼 타이탄-꿈꾸는 자 티아무트](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810049.jpg)<br>
 ![셀레스티얼 타이탄-심판하는 자 아리솀](https://github.com/CCC-Server/PG-Pics/blob/main/pics/128810050.jpg)<br>
