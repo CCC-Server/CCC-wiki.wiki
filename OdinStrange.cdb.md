@@ -12,12 +12,12 @@
 
 ## 카드들
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
-<img src="https://raw.githubusercontent.com/CCC-Server/PG-Pics/blob/master/pics/128810000.jpg" width="18%" />
-![메타모르비다-터뜨리는 트라](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816001.jpg)<br>
-![메타모르비다-흡수하는 타나](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816002.jpg)<br>
-![메타모르비다-자비의 비타](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816003.jpg)<br>
-![메타모르비다-공의의 넥스](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816004.jpg)<br>
-![메타모르비다-떠도는 구루미](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816005.jpg)<br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810001.jpg" width="18%" />
 ![메타모르비다-시로코의 악몽](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816006.jpg)<br>
 ![메타모르비다-먹어치우는 거스티](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816007.jpg)<br>
 ![제 5사도-무형의 시로코](https://github.com/CCC-Server/CCC-Pics/blob/main/pics/124816008.jpg)<br>
