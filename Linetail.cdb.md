@@ -312,6 +312,7 @@
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121082.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121083.jpg" width="18%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121086.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121084.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121085.jpg" width="18%" />
 </div>
@@ -330,6 +331,13 @@
 ①: 이 카드의 링크 앞의 몬스터의 레벨은 3개 올린다. <br>
 ②: 패를 1장 버리고, 자신 묘지의 환상마족 몬스터 1장을 대상으로 하여 발동할 수 있다. 그 몬스터를 패에 넣거나, 지속 함정 카드로 취급하고 자신의 마법 & 함정 존에 앞면 표시로 놓는다.<br>
 ③: 이 카드의 링크 앞에 몬스터 1장만이 특수 소환했을 경우에 발동할 수 있다. 그 몬스터와 속성이 같은 환상마족 몬스터 1장을 덱에서 패에 넣는다. <br><br>
+아제리우트 아밀리아<br>
+링크 4 / ←↓↑→ / 2800 / 어둠 / 환상마족 / 링크 / 효과<br>
+환상마족 효과 몬스터를 포함하는 몬스터 2장 이상<br>
+이 카드명의 ②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+①: 종족이나 속성이 이 카드의 링크 앞의 몬스터와 같은 필드 / 묘지의 몬스터를, 상대는 효과의 대상으로 할 수 없다.<br>
+②: 자신 / 상대의 엔드 페이즈에, 자신 묘지의 지속 함정 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 자신 필드에 세트한다.<br>
+③: 이 카드의 링크 앞에 몬스터가 특수 소환했을 경우, 자신 및 상대 필드의 카드를 1장씩 대상으로 하고 발동할 수 있다. 그 카드를 덱으로 되돌린다.<br><br>
 셰이드 아밀리아<br>
 지속함정<br>
 이 카드는 자신의 패 / 필드에서 몬스터 카드 1장을 묘지로 보내고, 세트한 턴에 발동할 수도 있다. <br>
