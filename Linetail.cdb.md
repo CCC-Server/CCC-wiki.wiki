@@ -313,8 +313,6 @@
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121082.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121083.jpg" width="18%" />
   <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121086.jpg" width="18%" />
-  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121084.jpg" width="18%" />
-  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121085.jpg" width="18%" />
 </div>
 <details>
     <summary>판타즈마 아밀리아</summary>
@@ -338,6 +336,22 @@
 ①: 종족이나 속성이 이 카드의 링크 앞의 몬스터와 같은 필드 / 묘지의 몬스터를, 상대는 효과의 대상으로 할 수 없다.<br>
 ②: 자신 / 상대의 엔드 페이즈에, 자신 묘지의 지속 함정 카드 1장을 대상으로 하고 발동할 수 있다. 그 카드를 자신 필드에 세트한다.<br>
 ③: 이 카드의 링크 앞에 몬스터가 특수 소환했을 경우, 자신 및 상대 필드의 카드를 1장씩 대상으로 하고 발동할 수 있다. 그 카드를 덱으로 되돌린다.<br><br>
+
+</details>
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121087.jpg" width="18%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121084.jpg" width="18%" />
+  <img src="https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124121085.jpg" width="18%" />
+  
+</div>
+<details>
+    <summary>퍼스널 매직 서클 오브 아밀리아</summary>
+
+필드마법<br>
+이 카드명의 ①②③의 효과는 각각 1턴에 1번밖에 사용할 수 없다.<br>
+①: 자신 필드에 몬스터가 존재하지 않을 경우에 발동할 수 있다. 이 카드를 파괴하고, 덱에서 "판타즈마 아밀리아" 1장을 패에 넣는다.<br>
+②: 자신 필드의 환상마족 몬스터가 전투 / 효과로 파괴될 경우, 대신에 이 카드를 파괴할 수 있다.<br>
+③: 자신 / 상대의 엔드 페이즈에 발동할 수 있다. "아밀리아" 마법 / 함정 카드 1장과 환상마족 몬스터 1장을 자신의 묘지에서 덱으로 되돌리고, 자신은 1장 드로우한다.<br><br>
 셰이드 아밀리아<br>
 지속함정<br>
 이 카드는 자신의 패 / 필드에서 몬스터 카드 1장을 묘지로 보내고, 세트한 턴에 발동할 수도 있다. <br>
