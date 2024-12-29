@@ -140,7 +140,7 @@
 **빛 / 어둠 속성 싱크로들을 다수 전개하여 상대 행동을 제한하는 전개덱 오리카.**
 ## 카드들
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810058.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/128810058.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810059.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810060.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810061.jpg" width="33%" />
