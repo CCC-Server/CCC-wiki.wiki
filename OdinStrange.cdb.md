@@ -162,6 +162,7 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810077.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810078.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810079.jpg" width="33%" />
+
 ## 주요 전략
 
 ## 여담
