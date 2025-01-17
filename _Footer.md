@@ -1,1 +1,1 @@
-[CCC 서버](https://github.com/CCC-Server)
+[CCC 서버](../../)
