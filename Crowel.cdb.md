@@ -1,4 +1,4 @@
-제작자 [Crowel](https://github.com/Ice-Pendragon)의 카드군에 관한 문서입니다.
+제작자 [Crowel](/Ice-Pendragon)의 카드군에 관한 문서입니다.
 
 # 령술사
 ## 개요
@@ -9,12 +9,12 @@
 한때는 꽤 흔했던 2차 창작 설정에서 파생된 IF의 이야기.
 
 ## 특징
-![화령술사 히타](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124061015.jpg)<br>
+![화령술사 히타](../../CCC-Pics/blob/main/pics/124061015.jpg?raw=true)<br>
 기존의 령사가 가진 컨트롤 탈취 효과를 가속화된 환경에 맞춰 재해석해, 타이밍을 크게 조정한 카드군.<br>
 상대 몬스터에게 공격받는다면 전투로 파괴되기 전에 먼저 효과를 발휘하며, 공격뿐 아니라 상대 몬스터가 발동한 효과도 무력화할 수 있다.<br>
 령사가 그렇듯이 령술사도 한번에 컨트롤할 수 있는 상대 몬스터는 최대 1장이지만, 컨트롤을 얻은 상대 몬스터가 사라지면 새로운 상대 몬스터를 컨트롤할 수 있게 된다!
 
-![대령술-「일류」](https://raw.githubusercontent.com/CCC-Server/CCC-Pics/main/pics/124061018.jpg)<br>
+![대령술-「일류」](../../CCC-Pics/blob/main/pics/124061018.jpg?raw=true)<br>
 또한, 필드 마법 "대령술-「일류」"는 기존의 빙의장착이 덱에서도 특수 소환되는 특징을 계승해서, 덱의 령술을 발동할 수 있게 해 준다.<br>
 컨트롤을 얻은 상대 몬스터를 언제든지 릴리스해 버릴 수 있게 되는, 굉장히 의지가 되는 필드 마법이다!
 
