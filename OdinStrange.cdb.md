@@ -173,7 +173,7 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810076.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810077.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810078.jpg" width="33%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810079.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810079.jpg" width="33%" />
 
 ## 주요 전략
 **1. 서치 효과는 거의 없다. 즉 드롤 & 로크 버드를 적극적으로 써서 증쥐를 케어할 수 있다.**<br>
