@@ -190,3 +190,45 @@
 필드 마법의 2번 효과 구현은 복잡해서 미안한 마음을 가지고 필드 마법만 ID님께 맡겼다....
 
 # 코스모 핀드
+
+## 덱 모티브
+**던전앤파이터의 핀드워 레이드의 코스모 핀드들.**
+
+## 개요
+**자괴에 이은 아드 및 개체 수 늘리기로 엑시즈로 이어 상대를 제압하는 전략의 전개덱 오리카.**<br>
+**유벨 엔진을 사용하도록 만들어졌다!**<br>
+
+
+## 카드들
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810083.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810084.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810085.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810086.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810087.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810088.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810089.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810090.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810091.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810092.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810093.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810094.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810095.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810096.jpg" width="33%" />
+
+## 주요 전략
+**유벨 엔진의 트리거가 되어 개체 수를 늘려서 엑시즈로 잇는다.**<br>
+**중력의 바이스는 전개에도, 돌파에도 도움이 될 수 있으나 묘지자원을 제외할 수 있다는 점에서 조심해야 한다.**<br>
+**엑시즈는 10랭크와 6랭크를 쓰는 편.**
+
+### 쓸만한 악마족 엑스트라 덱 몬스터
+#### 전개용
+**마계특파원 데스캐스터**<br>
+**언체인드소울킹 야마**<br>
+#### 견제용
+**팬텀 오브 유벨**<br>
+**DDD 노도대왕 이그제큐티브 시져**<br>
+**DDD 사치왕 데스 마키나**<br>
+**언체인드 소울 라기아**<br>
+#### 돌파용
+**로기어스텔라 티 폰**
