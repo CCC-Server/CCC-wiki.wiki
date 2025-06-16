@@ -5,20 +5,20 @@
 ## 커스텀 카드 크리에이터즈
 | 앞면 | 뒷면 |
 | --- | --- |
-| ![커스텀 카드 크리에이터즈](../../CCC-Pics/blob/main/pics/214720000.jpg?raw=true) | ![듀얼 개시시](../../CCC-Pics/blob/main/pics/301000003.jpg?raw=true) |
+| ![커스텀 카드 크리에이터즈](../../CCC-Libraries/blob/main/pics/pics/214720000.jpg?raw=true) | ![듀얼 개시시](../../CCC-Libraries/blob/main/pics/pics/301000003.jpg?raw=true) |
 
 자작 카드를 프로그래밍하시는 분들을 위한, 버그 테스트용 유틸리티.
 
 ## 드리미 드림 드리머즈
 | 앞면 | 뒷면 |
 | --- | --- |
-| ![드리미 드림 드리머즈](../../CCC-Pics/blob/main/pics/214720001.jpg?raw=true) | ![듀얼 개시시](../../CCC-Pics/blob/main/pics/301000003.jpg?raw=true) |
+| ![드리미 드림 드리머즈](../../CCC-Libraries/blob/main/pics/pics/214720001.jpg?raw=true) | ![듀얼 개시시](../../CCC-Libraries/blob/main/pics/pics/301000003.jpg?raw=true) |
 
 팬픽이나 가상 듀얼 등, 듀얼 로그를 구성하시는 분들을 위한 유틸리티.
 
 ## 초속의 러시로드!!
 | 앞면 | 뒷면 |
 | --- | --- |
-| ![초속의 러시로드!!](../../CCC-Pics/blob/main/pics/214720002.jpg?raw=true) | ![초속의 러시로드!! \(뒷면\)](../../CCC-Pics/blob/main/pics/214720003.jpg?raw=true) |
+| ![초속의 러시로드!!](../../CCC-Libraries/blob/main/pics/pics/214720002.jpg?raw=true) | ![초속의 러시로드!! \(뒷면\)](../../CCC-Libraries/blob/main/pics/pics/214720003.jpg?raw=true) |
 
 러시 듀얼과 OCG간의 드림매치를 위해 만들어진 유틸리티.<br>듀얼 영상에서의 사용을 위한, 스킬 카드 및 스킬 사용 여부가 보이지 않는 방식도 이후에 지원할 예정.
