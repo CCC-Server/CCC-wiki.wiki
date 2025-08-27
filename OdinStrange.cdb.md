@@ -190,7 +190,8 @@
 **마법족의 마을-마법사족 몬스터가 자신 필드에만 있을 시에 상대 마법 봉인**<br>
 **왕가의 골짜기 네크로밸리-묘지 봉인**<br>
 ## 여담
-필드 마법의 2번 효과 구현은 복잡해서 미안한 마음을 가지고 필드 마법만 ID님께 맡겼다....
+필드 마법의 2번 효과 구현은 복잡해서 미안한 마음을 가지고 필드 마법만 ID님께 맡겼다....<br>
+현재 오딘의 최강의 전개덱이다.
 
 # 코스모 핀드
 
@@ -239,3 +240,49 @@
 ## 여담
 **팬오유가 제한이 되어있어서 그 영향을 받고 있다....**<br>
 **오딘의 전개덱 중 유일하게 락이 없는 전개덱이다.**
+
+# 드래고니아
+
+## 덱 모티브
+**던전앤파이터의 바칼과 부하 용족들.**
+
+## 개요
+덤핑으로 횡전개, 결과물로 드래곤족 싱크로를 전개하여 상대를 견제한다!
+
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810102.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810103.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810104.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810105.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810106.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810107.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810108.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810109.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810110.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810111.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810112.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810113.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810114.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810115.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810116.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810117.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810118.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810119.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810120.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810121.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810122.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810123.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810124.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810125.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810126.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810127.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810128.jpg" width="33%" /><br>
+
+## 주요 전략
+1. 드래곤족 싱크로를 소환하는 것에 특화된 테마.<br>
+2. 묘지에서 효과를 발동하는 카드들이 많다.<br>
+3. 그 덕분에 겔드라허가 패에 있을 때는 드롤 & 로크 버드를 무시할 수 있고, 심지어 자턴 드롤로 증식의 G를 케어할 수 있다.<br>
+4. 오딘의 전개덱들이 다 그렇지만 초동들이 공격권이 되는 경우가 많다.<br>
+5. 폭룡왕의 어명이나 폭룡왕의 강림으로 말림패를 처리할 수 있다.
+
+## 여담
