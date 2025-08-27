@@ -247,7 +247,7 @@
 **던전앤파이터의 바칼과 부하 용족들.**
 
 ## 개요
-덤핑으로 횡전개, 결과물로 드래곤족 싱크로를 전개하여 상대를 견제한다!
+덤핑과 묘지 유발효과로 횡전개, 결과물로 드래곤족 싱크로를 전개하여 상대를 견제한다!
 
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810102.jpg" width="33%" />
