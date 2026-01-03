@@ -126,7 +126,8 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810081.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810082.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810097.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810098.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810098.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810133.jpg" width="33%"
 
 ## 주요 전략
 **1. 횡전개하고 2장을 에아로 링크, 그 후 펜듈럼세팅과 펜듈럼 소환하고 아셰마를 거쳐 마스터플레어 히페리온을 싱크로 소환, 플루토를 덤핑하고 묘지 효과로 천공의 성역을 서치, 발동하여 파샤스로 천사족 1장을 서치하여 캄빈을 특수 소환하거나 천사족을 일반소환하거나 신벌을 서치한다.(에손을 펜효과로 특수소환하면 일반소환권이 남으니 걱정말자.)**<br>
@@ -286,3 +287,13 @@
 5. 폭룡왕의 어명이나 폭룡왕의 강림으로 **말림패를 처리할 수 있다**.
 
 ## 여담
+
+
+# 헤블론
+
+## 덱 모티브
+**던전앤파이터의 루크와 가족들과 부하들.**
+
+## 개요
+
+
