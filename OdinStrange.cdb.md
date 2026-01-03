@@ -296,5 +296,26 @@
 **던전앤파이터의 루크와 가족들과 부하들.**
 
 ## 개요
+빛 속성 몬스터들의 엑시즈 소재 부여효과와 어둠 속성 몬스터들의 필드 이외 덤핑 트리거 효과로 전개, 상대를 선턴에 제압한다!
+
+<div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810134.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810135.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810136.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810137.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810138.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810139.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810140.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810141.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810142.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810143.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810144.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810145.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810146.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810147.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810148.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810149.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810150.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810151.jpg" width="33%" /><br>
 
 
