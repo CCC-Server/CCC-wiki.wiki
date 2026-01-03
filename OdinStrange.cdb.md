@@ -128,7 +128,7 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810097.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810098.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810133.jpg" width="33%"
-
+<br>
 ## 주요 전략
 **1. 횡전개하고 2장을 에아로 링크, 그 후 펜듈럼세팅과 펜듈럼 소환하고 아셰마를 거쳐 마스터플레어 히페리온을 싱크로 소환, 플루토를 덤핑하고 묘지 효과로 천공의 성역을 서치, 발동하여 파샤스로 천사족 1장을 서치하여 캄빈을 특수 소환하거나 천사족을 일반소환하거나 신벌을 서치한다.(에손을 펜효과로 특수소환하면 일반소환권이 남으니 걱정말자.)**<br>
 **2. 천공의 성역(천사족 전투 데미지 0)과 셀레스티얼 타이탄 크리에이션(자신 필드 천사족 전투 파괴 내성)이 갖춰지면 전투에 무적 판정이다. 여기에 마제스티 히페리온이라도 뽑으면 그대로 반사뎀까지.**
