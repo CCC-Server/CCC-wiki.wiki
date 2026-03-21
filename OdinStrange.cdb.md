@@ -123,10 +123,6 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810057.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810080.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810081.jpg" width="33%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810082.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810097.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810098.jpg" width="33%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810133.jpg" width="33%" />
 
 
 ## 주요 전략
