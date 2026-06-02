@@ -121,6 +121,7 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810054.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810055.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810057.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810080.jpg" width="33%" />
 
 ## 주요 전략
 **1. 횡전개하고 2장을 에아로 싱크로(메인 존에 소환해야 한다), 그 후 펜듈럼 세팅과 엑덱 덤핑 후 샐비지 효과를 활용하여 공격권으로 사용한다.**<br>
@@ -161,7 +162,6 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810077.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810078.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810079.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810080.jpg" width="33%" />
 
 ## 주요 전략
 **1. 서치 효과는 거의 없다. 즉 드롤 & 로크 버드를 적극적으로 써서 증쥐를 케어할 수 있다.**<br>
