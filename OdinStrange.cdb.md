@@ -120,9 +120,9 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810053.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810054.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810055.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810056.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810057.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810080.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810081.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810058.jpg" width="33%" /><br>
 
 
 ## 주요 전략
@@ -142,9 +142,9 @@
 **빛 / 어둠 속성 싱크로들을 다수 전개하여 상대 행동을 제한하는 전개덱 오리카.**
 ## 카드들
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810058.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810059.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810060.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810060.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810061.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810061.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810062.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810063.jpg" width="33%" /><br>
