@@ -122,6 +122,7 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810055.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810057.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810080.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810081.jpg" width="33%" />
 
 ## 주요 전략
 **1. 횡전개하고 2장을 에아로 싱크로(메인 존에 소환해야 한다), 그 후 펜듈럼 세팅과 엑덱 덤핑 후 샐비지 효과를 활용하여 공격권으로 사용한다.**<br>
@@ -189,20 +190,20 @@
 
 ## 카드들
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810082.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810083.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810084.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810085.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810084.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810085.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810086.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810087.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810088.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810087.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810088.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810089.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810090.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810091.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810090.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810091.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810092.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810093.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810094.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810093.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810094.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810095.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810096.jpg" width="33%" />
 
 ## 주요 전략
 **유벨 엔진의 트리거가 되어 개체 수를 늘려서 엑시즈로 잇는다.**<br>
@@ -234,6 +235,9 @@
 덤핑과 묘지 유발효과로 횡전개, 결과물로 드래곤족 싱크로를 전개하여 상대를 견제한다!
 
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810099.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810100.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810101.jpg" width="33%" /><br>
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810102.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810103.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810104.jpg" width="33%" /><br>
@@ -258,9 +262,6 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810123.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810124.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810125.jpg" width="33%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810126.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810127.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810128.jpg" width="33%" /><br>
 
 ## 주요 전략
 1. 드래곤족 싱크로를 소환하는 것에 특화된 테마.<br>
@@ -281,24 +282,24 @@
 빛 속성 몬스터들의 엑시즈 소재 부여효과와 어둠 속성 몬스터들의 필드 이외 덤핑 트리거 효과로 전개, 상대를 선턴에 제압한다!
 
 <div style="display: flex; flex-direction: row; justify-content: space-around;">
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810130.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810131.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810132.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810133.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810134.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810135.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810136.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810135.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810136.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810137.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810138.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810139.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810138.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810139.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810140.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810141.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810142.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810141.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810142.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810143.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810144.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810145.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810144.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810145.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810146.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810147.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810148.jpg" width="33%" /><br>
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810149.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810150.jpg" width="33%" />
-<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810151.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810147.jpg" width="33%" /><br>
 
 ## 주요 전략
 1. 빛 / 어둠 속성 랭크4, 랭크 8, 랭크 12 엑시즈를 소환하는 것에 특화된 테마.<br>
