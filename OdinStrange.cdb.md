@@ -300,6 +300,8 @@
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810145.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810146.jpg" width="33%" />
 <img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810147.jpg" width="33%" /><br>
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810148.jpg" width="33%" />
+<img src="https://github.com/CCC-Server/PG-Pics/blob/master/pics/128810149.jpg" width="33%" />
 
 ## 주요 전략
 1. 빛 / 어둠 속성 랭크4, 랭크 8, 랭크 12 엑시즈를 소환하는 것에 특화된 테마.<br>
